@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Геометрический калькулятор"
+        android:textSize="24dp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_marginTop="-90dp"
+        android:layout_marginBottom="50dp"/>
+    <ImageView
+        android:layout_width="150dp"
+        android:layout_height="133dp"
+        android:layout_marginBottom="70dp"
+        android:background="@drawable/image1"/>
+
+    <EditText
+        android:id="@+id/editTextLogin"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="20dp"
+        android:hint="Введите логин"
+        android:background="@drawable/editbox"
+        android:paddingStart="15dp"
+        android:paddingEnd="15dp"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/editTextPassword"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Введите пароль"
+        android:background="@drawable/editbox"
+        android:paddingStart="15dp"
+        android:paddingEnd="15dp"
+        android:textSize="16sp"
+        android:layout_marginBottom="60dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/button_sign"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Регистрация"
+        android:backgroundTint="#54E18D"
+        android:background="@drawable/editbox"
+        android:textAllCaps="false"
+        android:layout_gravity="bottom"
+        android:textColor="@color/white"
+        android:textSize="23dp" />
+</LinearLayout>
